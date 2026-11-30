@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Quadrascan",
-            url: "https://github.com/graupel/ios-quadrascan-sdk/releases/download/v0.20.1/Quadrascan-0.20.1.xcframework.zip",
-            checksum: "4c4ab6897b00f54688a7ba33d28239e8630942bd8226ebecd672c94707e67af5"
+            url: "https://github.com/graupel/ios-quadrascan-sdk/releases/download/v0.20.2/Quadrascan-0.20.2.xcframework.zip",
+            checksum: "6ff68f2f6fae9e5a0e9ed84df63d9c834c7dd386c9e13ab5eb0cdd9c985e5136"
         )
     ]
 )
