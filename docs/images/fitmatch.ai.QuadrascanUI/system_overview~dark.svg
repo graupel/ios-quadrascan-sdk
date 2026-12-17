@@ -1,0 +1,37 @@
+<svg id="system-overview" xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440">
+<defs>
+  <marker id="head" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+    <path d="M0,0 L12,6 L0,12 Z" fill="#f5f5f7"/>
+  </marker>
+</defs>
+<g font-family="SF Pro Text, Helvetica Neue, Helvetica, Arial" font-size="22" text-anchor="middle">
+  <rect x="20" y="10" width="190" height="70" fill="#76608a" stroke="#432d57" stroke-width="4"/>
+  <text x="115" y="53" fill="#ffffff">Your iOS App</text>
+  <rect x="740" y="10" width="190" height="70" fill="#76608a" stroke="#432d57" stroke-width="4"/>
+  <text x="835" y="53" fill="#ffffff">QuadrascanUI</text>
+
+  <g stroke="#f5f5f7" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round">
+    <line x1="115" y1="84" x2="115" y2="430"/>
+    <line x1="835" y1="84" x2="835" y2="430"/>
+  </g>
+
+  <rect x="823" y="160" width="24" height="190" fill="#d0cce6" stroke="#5a4e8a" stroke-width="4"/>
+
+  <g stroke="#f5f5f7" stroke-width="3" fill="none">
+    <line x1="118" y1="150" x2="819" y2="150" marker-end="url(#head)"/>
+    <line x1="819" y1="355" x2="118" y2="355" marker-end="url(#head)"/>
+  </g>
+
+  <g fill="#f5f5f7">
+    <text x="468" y="136">Configure &amp; Present</text>
+    <text x="468" y="314">Return Response via Closure</text>
+    <text x="468" y="341">(.success, .failure, .cancelled)</text>
+    <text x="965" y="196">Guided</text>
+    <text x="965" y="224">Scanning</text>
+    <text x="965" y="252">Capture</text>
+    <text x="965" y="292">Process Data &amp;</text>
+    <text x="965" y="320">Generate</text>
+    <text x="965" y="348">Results</text>
+  </g>
+</g>
+</svg>
