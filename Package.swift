@@ -10,13 +10,22 @@ let package = Package(
         .library(
             name: "Quadrascan",
             targets: ["Quadrascan"]
+        ),
+        .library(
+            name: "QuadrascanUI",
+            targets: ["QuadrascanUI", "Quadrascan"]
         )
     ],
     targets: [
         .binaryTarget(
             name: "Quadrascan",
-            url: "https://github.com/graupel/ios-quadrascan-sdk/releases/download/v0.20.2/Quadrascan-0.20.2.xcframework.zip",
-            checksum: "6ff68f2f6fae9e5a0e9ed84df63d9c834c7dd386c9e13ab5eb0cdd9c985e5136"
+            url: "https://github.com/graupel/ios-quadrascan-sdk/releases/download/v1.0.0/Quadrascan-1.0.0.xcframework.zip",
+            checksum: "092fe2cc089a9b0c5bf77562306d7a90577f76f233e4698c56fbf5d1f96b1116"
+        ),
+        .binaryTarget(
+            name: "QuadrascanUI",
+            url: "https://github.com/graupel/ios-quadrascan-sdk/releases/download/v1.0.0/QuadrascanUI-1.0.0.xcframework.zip",
+            checksum: "ef64dd15af7d51a224b36ae44b392b6457e8f7e8675813de3e1e7411e499d363"
         )
     ]
 )
